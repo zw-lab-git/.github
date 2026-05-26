@@ -1,7 +1,5 @@
 # ZW-Lab
 
-**Zedrak x Wither Laboratory**
-
 A small place for our projects, experiments, mods, launchers, and random ideas.  
 Un petit endroit pour nos projets, expériences, mods, launchers et idées random.
 
